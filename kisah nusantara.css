@@ -1,0 +1,186 @@
+body {
+  background: #041814;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url('https://i.pinimg.com/736x/3c/99/5a/3c995ad40fd5ae454ef5de25ee432550.jpg') center/cover;
+  display: flex;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  color: gold;
+}
+
+/* Section */
+.title-section {
+  color: gold;
+  font-family: 'Playfair Display';
+}
+
+/* Card */
+.card-box {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card-box:hover {
+  transform: translateY(-10px);
+}
+
+.icon {
+  font-size: 30px;
+}
+
+/* Center Image */
+.center-image img {
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+}
+
+/* Menu */
+.menu-list li {
+  padding: 10px;
+  border-bottom: 1px solid #1c4d42;
+  cursor: pointer;
+}
+
+.menu-list li:hover {
+  color: gold;
+}
+
+/* --- KISAH NUSANTARA LAYOUT --- */
+.kisah-nusantara {
+    background-color: #0a1a0a; /* Hijau Gelap sesuai Home */
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+     background-image: linear-gradient(rgba(10, 26, 10, 0.8), rgba(10, 26, 10, 0.8)), 
+                      url('https://i.pinimg.com/1200x/a9/cc/51/a9cc5175db9327a5b5065de33cdde151.jpg');
+                      
+}
+
+.h-font {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Header */
+.sub-title {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
+.main-title {
+    color: #fff;
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* Kotak Arti */
+.arti-wrapper {
+    margin-top: 2rem;
+}
+
+.border-gold {
+    border: 1.5px solid #c5a059 !important;
+}
+
+.arti-label {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #0a1a0a;
+    padding: 0 20px;
+    color: #c5a059;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* Sejarah Singkat */
+.section-heading {
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.story-text p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.text-light-muted {
+    color: #d1d1d1;
+}
+
+/* Bingkai Foto Emas */
+.image-frame-gold {
+    background: #c5a059;
+    padding: 8px;
+    display: inline-block;
+}
+
+.inner-frame {
+    border: 2px solid #0a1a0a;
+}
+
+/* Filosofi Section */
+.philosophy-box {
+    background-image: linear-gradient(rgba(10, 26, 10, 0.8), rgba(10, 26, 10, 0.8)), 
+                      url('https://www.transparenttextures.com/patterns/batik-fractal.png');
+}
+
+/* Galeri 4 Kotak di Bawah */
+.gallery-card-wayang {
+    background: #1a2a1a;
+    border: 1px solid #c5a059;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.gallery-card-wayang:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-card-wayang img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.label-box {
+    background: #333322;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-top: 2px solid #c5a059;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+    background-color: rgba(0, 0, 0, 0.8) !important; /* Gelap transparan */
+  color: #fff;
+}

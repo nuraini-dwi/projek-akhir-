@@ -1,0 +1,81 @@
+body {
+  background: #041814;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(20, 19, 19, 0.7), rgba(20, 19, 19, 0.7)),
+              url('bg\ dapur\ tips.jpg');
+  display: flex;
+  align-items: center;
+}
+
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  color: gold;
+}
+
+/* Section */
+.title-section {
+  color: gold;
+  font-family: 'Playfair Display';
+}
+
+/* Card */
+.card-box {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card-box:hover {
+  transform: translateY(-10px);
+}
+
+.icon {
+  font-size: 30px;
+}
+
+/* Center Image */
+.center-image img {
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+}
+
+/* Menu */
+.menu-list li {
+  padding: 10px;
+  border-bottom: 1px solid #07251f;
+  cursor: pointer;
+}
+
+.menu-list li:hover {
+  color: gold;
+}
+
+/* Button */
+.btn-gold {
+  background: gold;
+  border: none;
+  color: black;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020d0a;
+}
